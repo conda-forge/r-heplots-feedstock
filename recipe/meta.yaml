@@ -3,7 +3,7 @@
 
 package:
   name: r-heplots
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 4a03f3acabba375cdbb89fbf28d32ad3d60b1281d205efc8b03b7788c8b9e9b5
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
